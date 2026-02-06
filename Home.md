@@ -1,3 +1,17 @@
-Welcome to the ArcCreate-Floony-Macro wiki!
+Here you can find the manual, instruction, and something something (pls give me motivation to do this)
 
-Table of content
+Macro Structure
+- Arcs Segmentation
+   - Generate
+     - Zig-Zag
+     - Ran
+     - Reverse Ran
+     - Square Wave
+     - Line
+- Effect / Gimmick
+- Modify Elements
+- Create Elements
+- Selection
+- Special Elements
+- Funny
+- Changelog
