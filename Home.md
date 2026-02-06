@@ -1,18 +1,18 @@
 Here you can find the manual, instruction, and something something (pls give me motivation to do this)
 
 # Macro Structure
-- Arcs Segmentation
+Arcs Segmentation
 
-- Effect / Gimmick
+Effect / Gimmick
 
-- Modify Elements
+Modify Elements
 
-- Create Elements
+Create Elements
 
-- Selection
+Selection
 
-- Special Elements
+Special Elements
 
-- The funny
+The funny
 
-- Changelog
+Changelog
