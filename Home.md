@@ -69,11 +69,11 @@ GLOBAL SETTINGS / DEFAULTS:
 - **Glitch segments**: default: Context.beatlineDensity × 4; glitch BPM defaults to current BPM; rangeBPM default is large.
 
 **MACROS TYPES:**
-Macro | Function | Key Details
+Type | Function | Description 
 -- | -- | --
-GRADUAL | Creates a smooth tempo transition. | Interpolates BPM between Start and End values using chosen easing. Distributes timing points evenly.
-BOUNCE | Creates a tempo "swell." | Splits the range in half: eases from Initial → Mid, then returns from Mid → Initial. Ends at the original bpm.
-GLITCH | Creates rapid BPM flickering. | Alternates BPM aggressively between ±Range and Glitch values every 1ms. Best used for short, high-intensity ranges.
+Gradual | Creates a smooth tempo transition. | Interpolates BPM between Start and End values using chosen easing. Distributes timing points evenly.
+Bounce | Creates a tempo "swell." | Splits the range in half: eases from Initial → Mid, then returns from Mid → Initial. Ends at the original bpm.
+Glitch | Creates rapid BPM flickering. | Alternates BPM aggressively between ±Range and Glitch values every 1ms. Best used for short, high-intensity ranges.
 
 **DIALOG FIELDS (Gradual / Bounce):**
 Field | Description | Supported Values
