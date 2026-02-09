@@ -28,7 +28,7 @@ Note: arcs A and B must share: start timing, end timing, color, timing group, an
 <br>
 
 **Split Macros (Run any macro in Split > then pick a single arc or multiple in chronological order):**
-Split Methods | Result
+Split Methods | Description
 -- | --
 Normal | Splits the arc into equal segments based on the current beatline density.
 Chunky | Creates a "stepped" look by adding midpoints to every slice.
@@ -55,15 +55,68 @@ TIPS:
 - If segments overlap badly with following notes, adjust beatlineDensity or reduce Multiplier.
 
 ## Effect / Gimmick
+### Arc Rain
+### Timing Tools
+A Collection of timing-effect macros to produce gradual / stutter or glitch / easing gimmicks:
+- **Gradual** = smooth BPM interpolation using easing functions.
+- **Bounce** = BPM that eases from initial → mid → initial (bouncy curve).
+- **Glitch** = segmented high/negative BPM stutters for glitch effects.1. 
 
-### Create Elements
+GLOBAL SETTINGS / DEFAULTS:
+- **Division**: number of segments per selected time range (defaults to Context.beatlineDensity or last used).
+- **Start / End BPM**: expressions are allowed (evaluated via evaluateMathExpression).
+- **Easing**: many presets supported (linear, quad in/out, cubic, quart, quint, expo, elastic, etc.).
+- **Glitch segments**: default: Context.beatlineDensity × 4; glitch BPM defaults to current BPM; rangeBPM default is large.
 
-### Modify Elements
+**MACROS TYPES:**
+Macro | Function | Key Details
+-- | -- | --
+GRADUAL | Creates a smooth tempo transition. | Interpolates BPM between Start and End values using chosen easing. Distributes timing points evenly.
+BOUNCE | Creates a tempo "swell." | Splits the range in half: eases from Initial → Mid, then returns from Mid → Initial. Ends at the original bpm.
+GLITCH | Creates rapid BPM flickering. | Alternates BPM aggressively between ±Range and Glitch values every 1ms. Best used for short, high-intensity ranges.
 
-### Special Elements
+**DIALOG FIELDS (Gradual / Bounce):**
+Field | Description | Supported Values
+-- | -- | --
+Division / Segments | Determines the number of intermediate timing points created. | Integers (e.g., 8, 16, 32)
+Start / End BPM | The target tempo values for the transition. | Numbers or Math Expressions
+Easing | The mathematical curve used for the BPM transition. | Presets: l, qi, qo, qio, ci, qrnti, elio, etc.
 
-### Selection
+USAGE STEPS:
+1. Select a time range (tStart, tEnd).
+2. Run the desired timing macro (Gradual / Bounce / Glitch).
+3. Fill dialog values (division, BPM expressions, easing) and confirm.
+4. Inspect and, if needed, adjust timings manually.
 
-### The funny
+IMPORTANT BEHAVIOR & DETAILS:
+- **Expression support:** BPM fields accept arithmetic expressions (e.g. 120 / 2) evaluated by evaluateMathExpression = useful for dynamic BPMs.
+- **Easing functions:** Many easing curves are available; choose ones like **exi/exo** for exponential ramps or **elio/elo** for elastic feel.
+- **Glitch caution:** Glitch creates extreme BPMs (often negative or extremely large). Use only in short bursts and test audio/visual feedback.
+- **Division edge-cases:** Very high divisions can create many timing events; keep performance in mind.
 
-### Changelog
+TIPS:
+- For musical-feeling accelerando, use Gradual with division ≈ beatlineDensity and a smooth easing (l or qio).
+- Use Glitch only on short ranges; check often = high absolute BPMs can behave unexpectedly.
+
+### Pause / Sudden / Teleport
+A Collection of timing-effect gimmicks that manipulate timing points relative to long notes:
+
+## Create Elements
+This macro adds something
+
+## Modify Elements
+This macro modify something
+
+## Special Elements
+This macro is a special one
+
+### Camera
+
+## Selection
+This macro selects something
+
+## The funny
+This macro is kinda funny
+
+## Changelog
+This shows the full history of what changed so far
